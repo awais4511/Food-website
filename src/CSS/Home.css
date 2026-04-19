@@ -1,0 +1,214 @@
+.home-container {
+  background: linear-gradient(to right, rgba(0, 0, 0, 0.85), rgba(0, 0, 0, 0.6)),
+              url('../assets/images.jfif'); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  font-family: 'Segoe UI', sans-serif;
+  height: 100vh;
+  width: 100%;
+  color: white;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 100px;
+  position: relative;
+  box-sizing: border-box;
+}
+
+.home {
+  max-width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.home h1 {
+  font-size: 3.5rem;
+  color: #ffffff;
+  margin-bottom: 20px;
+  font-weight: bold;
+  line-height: 1.2;
+}
+
+.home-para {
+  margin-bottom: 30px;
+}
+
+.home-para p {
+  font-size: 1.1rem;
+  color: #dddddd;
+  line-height: 1.6;
+  max-width: 600px;
+  margin: 0;
+}
+
+.home-container button {
+  align-self: flex-start;
+  height: 50px;
+  width: 180px;
+  border-radius: 5px;
+  background: #FF9900;
+  color: white;
+  border: none;
+  margin-top: 30px;
+  font-size: 16px;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background 0.3s ease;
+}
+
+.home-container button:hover {
+  background: #e88e00;
+}
+
+.home-container::after {
+  content: '';
+  position: absolute;
+  right: 80px;
+  top: 50%;
+  transform: translateY(-50%);
+  width: 500px;
+  height: 500px;
+  background: url('../assets/food-home.png') no-repeat center center/contain;
+  z-index: 1;
+}
+
+.h1 {
+  text-align: center;
+  margin-top: 30px;
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  gap: 2rem;
+  padding: 2rem;
+  flex-wrap: wrap;
+  background-color: #f9f9f9;
+  border-radius: 16px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.container span {
+  flex: 1 1 300px;
+}
+
+.container img {
+  width: 100%;
+  max-width: 400px;
+  height: auto;
+  border-radius: 12px;
+  object-fit: cover;
+  margin-left: 100px;
+}
+
+.container h1 {
+  font-size: 1.8rem;
+  margin-bottom: 1rem;
+  color: #333;
+}
+
+.container p {
+  font-size: 1rem;
+  line-height: 1.6;
+  color: #555;
+}
+
+.container button {
+  height: 50px;
+  width: 150px;
+  border: none;
+  border-radius: 10px;
+  background: #FF9900;
+  color: white;
+  cursor: pointer;
+}
+
+hr {
+  height: 8px;
+  width: 100%;
+  background: #333;
+}
+
+/* RESPONSIVE STYLES */
+@media (max-width: 1024px) {
+  .home-container {
+    flex-direction: column;
+    justify-content: center;
+    padding: 40px 30px;
+    text-align: center;
+  }
+
+  .home {
+    max-width: 100%;
+    align-items: center;
+  }
+
+  .home h1 {
+    font-size: 2.5rem;
+  }
+
+  .home-container button {
+    align-self: center;
+  }
+
+  .home-container::after {
+    position: static;
+    width: 300px;
+    height: 300px;
+    margin-top: 40px;
+  }
+
+  .container img {
+    margin-left: 0;
+  }
+}
+
+@media (max-width: 768px) {
+  .home h1 {
+    font-size: 2rem;
+  }
+
+  .home-para p {
+    font-size: 1rem;
+  }
+
+  .container {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .container h1 {
+    font-size: 1.5rem;
+  }
+
+  .container p {
+    font-size: 0.95rem;
+  }
+}
+
+@media (max-width: 480px) {
+  .home h1 {
+    font-size: 1.7rem;
+  }
+
+  .home-container button {
+    width: 150px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .container button {
+    width: 130px;
+    height: 45px;
+    font-size: 14px;
+  }
+
+  .home-container::after {
+    width: 250px;
+    height: 250px;
+  }
+}
